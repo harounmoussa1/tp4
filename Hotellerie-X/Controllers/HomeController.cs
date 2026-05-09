@@ -8,7 +8,7 @@ namespace Hotellerie_X.Controllers
     {
         public IActionResult Index()
         {
-            return View();
+            return RedirectToAction("Index", "Hotels");
         }
 
         public IActionResult Privacy()
